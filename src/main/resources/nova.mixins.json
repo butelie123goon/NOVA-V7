@@ -1,0 +1,2 @@
+{ "required": true, "package": "nova.mixin", "compatibilityLevel": "JAVA_21",
+  "client": ["GameRendererMixin", "SkyMixin", "MinecraftAccessor", "TotemPopMixin", "HandMixin", "ThemeMixin", "FovMixin", "ContainerAccessor"], "injectors": { "defaultRequire": 1 } }
